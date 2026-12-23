@@ -1,0 +1,384 @@
+/* Mise en page impression & export PDF (1 colonne, 1 page A4) */
+
+@page {
+  size: A4 portrait;
+  margin: 8.5mm 11mm;
+}
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    animation: none !important;
+    transition: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-family: "Liberation Sans", Arial, "Helvetica Neue", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important;
+    font-size: 8.4pt !important;
+    line-height: 1.25 !important;
+  }
+
+  .no-print,
+  .screen-only,
+  .bg-stage,
+  .header,
+  .progress,
+  .side-nav,
+  .footer,
+  .actions,
+  .copy-btn,
+  .copy-msg,
+  .skip-link {
+    display: none !important;
+  }
+
+  a,
+  a:visited {
+    color: #111111 !important;
+    text-decoration: none !important;
+    border: none !important;
+  }
+
+  a::after,
+  a[href]::after {
+    content: none !important;
+  }
+
+  /* 1-column full-width layout */
+  .main,
+  .section,
+  .wrap,
+  .timeline,
+  .grid-3,
+  .grid-2,
+  .list,
+  .now-list {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+  }
+
+  .section {
+    margin-bottom: 5.5pt !important;
+  }
+
+  .section:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  .sec-head {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .banner,
+  .card,
+  .item,
+  .now-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* ---- Profil ---- */
+  #profil .wrap {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .name {
+    order: 1;
+    font-size: 16.5pt !important;
+    font-weight: 700 !important;
+    line-height: 1.15 !important;
+    margin: 0 0 1.5pt !important;
+    color: #133b6e !important;
+  }
+
+  .role {
+    order: 2;
+    font-size: 9.6pt !important;
+    font-weight: 500 !important;
+    color: #374151 !important;
+    margin: 0 0 4pt !important;
+  }
+
+  .contact {
+    order: 3;
+    font-style: normal !important;
+    margin: 0 0 5.5pt !important;
+  }
+
+  .contact-list {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 1.5pt 0 !important;
+  }
+
+  .contact-item {
+    display: inline-flex !important;
+    font-size: 8.2pt !important;
+    color: #111111 !important;
+  }
+
+  .contact-item:not(:last-child)::after {
+    content: "·";
+    margin: 0 5pt;
+    color: #6b7280;
+    font-weight: 600;
+  }
+
+  .banner {
+    order: 4;
+    padding: 4.5pt 7.5pt !important;
+    background: #f4f8fc !important;
+    border: 0.5pt solid #c8d8ea !important;
+    border-left: 2.5pt solid #1a5496 !important;
+    border-radius: 0 !important;
+  }
+
+  .banner-title {
+    font-size: 9pt !important;
+    font-weight: 700 !important;
+    margin: 0 0 1.5pt !important;
+    color: #1a5496 !important;
+  }
+
+  .banner-meta {
+    font-size: 8.3pt !important;
+    font-weight: 600 !important;
+    margin: 0 0 1.5pt !important;
+    color: #1f2937 !important;
+  }
+
+  .banner-text {
+    font-size: 8.4pt !important;
+    color: #374151 !important;
+    margin: 0 !important;
+  }
+
+  /* ---- Section Headers (Pronounced Blue for Easy Visual Scanning) ---- */
+  .sec-head {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    margin: 0 0 3.5pt !important;
+    padding: 0 0 1.5pt !important;
+    border-bottom: 1pt solid #1a5496 !important;
+  }
+
+  .sec-title {
+    font-size: 9.4pt !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    color: #1a5496 !important;
+    margin: 0 !important;
+  }
+
+  /* ---- Cards & Items ---- */
+  .card {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 3.8pt !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    transform: none !important;
+  }
+
+  .card:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  .row-head {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    gap: 8pt !important;
+    margin: 0 0 0.5pt !important;
+  }
+
+  .item-title {
+    font-size: 8.9pt !important;
+    font-weight: 700 !important;
+    color: #111111 !important;
+    margin: 0 !important;
+  }
+
+  .date {
+    font-family: inherit !important;
+    font-size: 8.1pt !important;
+    font-weight: 500 !important;
+    color: #374151 !important;
+    white-space: nowrap !important;
+  }
+
+  .sub {
+    font-size: 8.3pt !important;
+    font-weight: 600 !important;
+    color: #1f2937 !important;
+    margin: 0 0 1pt !important;
+  }
+
+  .desc {
+    font-size: 8.4pt !important;
+    color: #374151 !important;
+    margin: 0 !important;
+  }
+
+  .project {
+    padding-bottom: 4pt !important;
+    border-bottom: 0.4pt solid #d1d5db !important;
+  }
+
+  .project:last-child {
+    padding-bottom: 0 !important;
+    border-bottom: none !important;
+  }
+
+  .result {
+    margin: 1.5pt 0 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    font-size: 8.3pt !important;
+    font-weight: 600 !important;
+    color: #111111 !important;
+  }
+
+  /* ---- Skills (Compact Inline Rows) ---- */
+  .skill-box {
+    margin-bottom: 2.8pt !important;
+    line-height: 1.32 !important;
+  }
+
+  .skill-box .box-title {
+    display: inline !important;
+    font-size: 8.5pt !important;
+    font-weight: 700 !important;
+    color: #1a5496 !important;
+    margin: 0 !important;
+  }
+
+  .skill-box .box-title::after {
+    content: ": ";
+  }
+
+  .chips {
+    display: inline !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .chip {
+    display: inline !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    font-size: 8.4pt !important;
+    font-weight: 400 !important;
+    color: #374151 !important;
+  }
+
+  .chip:not(:last-child)::after {
+    content: " · ";
+    color: #6b7280;
+    font-weight: 600;
+  }
+
+  /* ---- Campus Life & Now ---- */
+  #vie-etudiante .box-title {
+    display: block !important;
+    font-size: 8.5pt !important;
+    font-weight: 700 !important;
+    color: #1a5496 !important;
+    margin: 0 0 1.5pt !important;
+  }
+
+  .item,
+  .now-item {
+    display: block !important;
+    position: relative !important;
+    margin: 0 0 1.8pt !important;
+    padding: 0 0 0 8pt !important;
+    font-size: 8.3pt !important;
+    color: #374151 !important;
+  }
+
+  .item:last-child,
+  .now-item:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  .item::before,
+  .now-item::before {
+    content: "•" !important;
+    position: absolute !important;
+    left: 1pt !important;
+    top: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    color: #1f2937 !important;
+    font-weight: 700 !important;
+  }
+
+  .item-role {
+    display: inline !important;
+    font-size: 8.3pt !important;
+    font-weight: 600 !important;
+    color: #111111 !important;
+  }
+
+  .item-role::after {
+    content: " — ";
+    font-weight: 400;
+    color: #6b7280;
+  }
+
+  .item-desc {
+    display: inline !important;
+    font-size: 8.3pt !important;
+    color: #374151 !important;
+  }
+
+  .now-date {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    font-size: 7.9pt !important;
+    font-weight: 500 !important;
+    color: #374151 !important;
+  }
+}
