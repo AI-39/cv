@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="fr" data-theme="profil">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alberto IYASE — CV Stage Ouvrier | IMT Atlantique</title>
+    <meta
+      name="description"
+      content="CV d’Alberto IYASE, élève-ingénieur en 1re année à IMT Atlantique (Nantes), en recherche d’un stage ouvrier du 7 juin au 18 juillet 2027."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b4f8a'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='14' font-weight='700' fill='%23ffffff'%3EAI%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <div class="bg-stage no-print" aria-hidden="true">
+      <div class="bg-img active" data-bg="profil">
+        <img src="./assets/bg/bg-1.jpg" alt="" loading="eager" decoding="async" />
+      </div>
+      <div class="bg-img" data-bg="experiences">
+        <img src="./assets/bg/bg-2.jpg" alt="" loading="lazy" decoding="async" />
+      </div>
+      <div class="bg-img" data-bg="vie-etudiante">
+        <img src="./assets/bg/bg-3.jpg" alt="" loading="lazy" decoding="async" />
+      </div>
+    </div>
+
+    <a class="skip-link no-print" href="#contenu" data-i18n="ui.skip">
+      Aller au contenu principal
+    </a>
+
+    <div class="progress no-print" aria-hidden="true">
+      <div class="progress-bar" id="progression"></div>
+    </div>
+
+    <header class="header no-print">
+      <a href="#profil" class="brand" data-i18n="profil.name">Alberto IYASE</a>
+      <div class="controls">
+        <nav class="langs" aria-label="Sélecteur de langue" data-i18n-aria="ui.langNav">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">
+            FR
+          </button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">
+            ES
+          </button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">
+            EN
+          </button>
+        </nav>
+        <a
+          id="lien-pdf"
+          class="btn js-pdf"
+          href="./cv-fr.pdf"
+          download="cv-fr.pdf"
+          data-i18n="ui.pdf"
+        >
+          Télécharger le PDF
+        </a>
+      </div>
+    </header>
+
+    <nav class="side-nav no-print" aria-label="Navigation des sections" data-i18n-aria="ui.secNav">
+      <a class="nav-link active" href="#profil" data-target="profil" aria-current="location">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="nav-label" data-i18n="nav.profil">Profil</span>
+      </a>
+      <a class="nav-link" href="#formation" data-target="formation">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="nav-label" data-i18n="nav.formation">Formation</span>
+      </a>
+      <a class="nav-link" href="#experiences" data-target="experiences">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="nav-label" data-i18n="nav.experiences">Expériences</span>
+      </a>
+      <a class="nav-link" href="#competences" data-target="competences">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="nav-label" data-i18n="nav.competences">Compétences</span>
+      </a>
+      <a class="nav-link" href="#vie-etudiante" data-target="vie-etudiante">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="nav-label" data-i18n="nav.vie">Vie étudiante</span>
+      </a>
+      <a class="nav-link" href="#actuel" data-target="actuel">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="nav-label" data-i18n="nav.actuel">En ce moment</span>
+      </a>
+    </nav>
+
+    <main id="contenu" class="main">
+      <!-- 1. Profil -->
+      <section id="profil" class="section profil" data-theme="profil">
+        <div class="wrap">
+          <p class="eyebrow screen-only" data-i18n="profil.eyebrow">
+            Stage ouvrier · 7 juin – 18 juillet 2027
+          </p>
+          <h1 class="name" data-i18n="profil.name">Alberto IYASE</h1>
+          <p class="role" data-i18n="profil.title">
+            Élève-ingénieur 1re année — IMT Atlantique (Campus de Nantes)
+          </p>
+
+          <div class="banner">
+            <h2 class="banner-title" data-i18n="profil.stageTitle">
+              Recherche de stage ouvrier (6 semaines)
+            </h2>
+            <p class="banner-meta" data-i18n="profil.stageMeta">
+              Du 7 juin au 18 juillet 2027 · Tous secteurs industriels, production, logistique ou terrain · Nantes, Côtes-d’Armor &amp; France
+            </p>
+            <p class="banner-text" data-i18n="profil.stagePitch">
+              Sérieux, endurant et habitué au travail en équipe à rythme soutenu (2 saisons en restauration), je souhaite découvrir les réalités du terrain et m’investir pleinement dans un poste d’opérateur.
+            </p>
+          </div>
+
+          <address class="contact">
+            <ul class="contact-list">
+              <li class="contact-item email-item">
+                <a id="email" href="mailto:iyasealberto@gmail.com">iyasealberto@gmail.com</a>
+                <button
+                  type="button"
+                  id="copier-email"
+                  class="copy-btn no-print"
+                  data-email="iyasealberto@gmail.com"
+                  data-i18n="ui.copy"
+                >
+                  Copier
+                </button>
+                <span id="etat-copie" class="copy-msg no-print" role="status" aria-live="polite"></span>
+              </li>
+              <li class="contact-item">
+                <a href="tel:+33748451267">+33 7 48 45 12 67</a>
+              </li>
+              <li class="contact-item">
+                <span data-i18n="profil.city">Nantes (44) &amp; Guingamp (22)</span>
+              </li>
+              <li class="contact-item">
+                <a
+                  href="https://www.linkedin.com/in/alberto-iyase/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  linkedin.com/in/alberto-iyase
+                </a>
+              </li>
+            </ul>
+          </address>
+
+          <div class="actions no-print">
+            <a class="btn js-pdf" href="./cv-fr.pdf" download="cv-fr.pdf" data-i18n="ui.pdf">
+              Télécharger le PDF
+            </a>
+            <a class="btn-ghost" href="#formation" data-i18n="ui.explore">
+              Parcourir le CV
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Formation -->
+      <section id="formation" class="section" data-theme="formation">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="sec-num screen-only">02</span>
+            <h2 class="sec-title" data-i18n="formation.title">Formation</h2>
+          </header>
+
+          <ol class="timeline">
+            <li class="card">
+              <div class="row-head">
+                <h3 class="item-title" data-i18n="formation.e1.degree">
+                  Diplôme d’Ingénieur Généraliste (1re année)
+                </h3>
+                <span class="date" data-i18n="formation.e1.period">2026 – 2029</span>
+              </div>
+              <p class="sub" data-i18n="formation.e1.school">IMT Atlantique — Campus de Nantes</p>
+              <p class="desc" data-i18n="formation.e1.details">
+                Tronc commun d’ingénierie générale : sciences du numérique, télécommunications, informatique, IA et ouverture industrielle.
+              </p>
+            </li>
+
+            <li class="card">
+              <div class="row-head">
+                <h3 class="item-title" data-i18n="formation.e2.degree">
+                  CPGE PCSI, PSI puis PSI* — Physique et Sciences de l’Ingénieur
+                </h3>
+                <span class="date" data-i18n="formation.e2.period">2023 – 2026</span>
+              </div>
+              <p class="sub" data-i18n="formation.e2.school">Lycée Janson de Sailly — Paris</p>
+              <p class="desc" data-i18n="formation.e2.details">
+                Sciences industrielles de l’ingénieur, physique, mathématiques, algorithmique (Python) et rigueur de travail intensive.
+              </p>
+            </li>
+
+            <li class="card">
+              <div class="row-head">
+                <h3 class="item-title" data-i18n="formation.e3.degree">Baccalauréat Général</h3>
+                <span class="date" data-i18n="formation.e3.period">2023</span>
+              </div>
+              <p class="sub" data-i18n="formation.e3.school">
+                Lycée François Rabelais — Saint-Brieuc (Côtes-d’Armor)
+              </p>
+              <p class="desc" data-i18n="formation.e3.details">
+                Parcours scientifique solide préparant à l’admission en classes préparatoires aux grandes écoles (CPGE).
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 3. Expériences & Projets -->
+      <section id="experiences" class="section" data-theme="experiences">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="sec-num screen-only">03</span>
+            <h2 class="sec-title" data-i18n="experiences.title">Expériences &amp; projets</h2>
+          </header>
+
+          <div class="grid-3">
+            <article class="card project">
+              <div class="row-head">
+                <h3 class="item-title" data-i18n="experiences.p1.title">
+                  Serveur saisonnier (2 étés consécutifs)
+                </h3>
+                <span class="date" data-i18n="experiences.p1.period">Étés 2023 &amp; 2024</span>
+              </div>
+              <p class="sub" data-i18n="experiences.p1.context">
+                La P’tite Crêperie — Callac (Côtes-d’Armor)
+              </p>
+              <p class="desc" data-i18n="experiences.p1.desc">
+                Service en salle en période de forte affluence, mise en place, coordination cuisine-salle, entretien et respect des normes d’hygiène.
+              </p>
+              <p class="result" data-i18n="experiences.p1.result">
+                Résultat : autonomie rapide en coup de feu, endurance debout, ponctualité et reconduction sur deux étés.
+              </p>
+            </article>
+
+            <article class="card project">
+              <div class="row-head">
+                <h3 class="item-title" data-i18n="experiences.p2.title">
+                  Projets d’ingénierie &amp; travaux pratiques
+                </h3>
+                <span class="date" data-i18n="experiences.p2.period">2024 – 2026</span>
+              </div>
+              <p class="sub" data-i18n="experiences.p2.context">
+                IMT Atlantique (Nantes) &amp; CPGE PSI/PSI* (Paris)
+              </p>
+              <p class="desc" data-i18n="experiences.p2.desc">
+                Analyse et modélisation de systèmes industriels, mesures expérimentales en TP et projets collectifs en informatique et sciences de l’ingénieur.
+              </p>
+              <p class="result" data-i18n="experiences.p2.result">
+                Résultat : démarche méthodique, travail efficace en équipe et respect strict des délais et protocoles.
+              </p>
+            </article>
+
+            <article class="card project">
+              <div class="row-head">
+                <h3 class="item-title" data-i18n="experiences.p3.title">
+                  Conception de ce CV web &amp; PDF multilingue
+                </h3>
+                <span class="date" data-i18n="experiences.p3.period">Décembre 2026</span>
+              </div>
+              <p class="sub" data-i18n="experiences.p3.context">Projet personnel</p>
+              <p class="desc" data-i18n="experiences.p3.desc">
+                Création d’un CV web léger en HTML, CSS et JavaScript, couplé à un export PDF A4 propre et synchronisé en trois langues (FR, ES, EN).
+              </p>
+              <p class="result" data-i18n="experiences.p3.result">
+                Résultat : support de candidature clair, rapide et lisible aussi bien sur navigateur que sur papier.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Compétences -->
+      <section id="competences" class="section" data-theme="competences">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="sec-num screen-only">04</span>
+            <h2 class="sec-title" data-i18n="skills.title">Compétences</h2>
+          </header>
+
+          <div class="grid-2 skills">
+            <div class="card skill-box">
+              <h3 class="box-title" data-i18n="skills.langs.title">Langues</h3>
+              <ul class="chips">
+                <li class="chip" data-i18n="skills.langs.i1">Français — Niveau natif (C2)</li>
+                <li class="chip" data-i18n="skills.langs.i2">Espagnol — Niveau natif (C2)</li>
+                <li class="chip" data-i18n="skills.langs.i3">Anglais — Niveau natif (C2)</li>
+              </ul>
+            </div>
+
+            <div class="card skill-box">
+              <h3 class="box-title" data-i18n="skills.field.title">Opérationnel &amp; terrain</h3>
+              <ul class="chips">
+                <li class="chip" data-i18n="skills.field.i1">
+                  Travail en cadence soutenue &amp; polyvalence
+                </li>
+                <li class="chip" data-i18n="skills.field.i2">
+                  Respect des consignes, hygiène &amp; sécurité
+                </li>
+                <li class="chip" data-i18n="skills.field.i3">
+                  Organisation de poste &amp; rigueur d’exécution
+                </li>
+                <li class="chip" data-i18n="skills.field.i4">
+                  Accueil, relation client &amp; coordination d’équipe
+                </li>
+              </ul>
+            </div>
+
+            <div class="card skill-box">
+              <h3 class="box-title" data-i18n="skills.digital.title">Numérique &amp; technique</h3>
+              <ul class="chips">
+                <li class="chip" data-i18n="skills.digital.i1">
+                  Bases en cybersécurité, télécoms &amp; IA
+                </li>
+                <li class="chip" data-i18n="skills.digital.i2">
+                  Python, HTML / CSS / JavaScript
+                </li>
+                <li class="chip" data-i18n="skills.digital.i3">Git &amp; outils bureautiques</li>
+              </ul>
+            </div>
+
+            <div class="card skill-box">
+              <h3 class="box-title" data-i18n="skills.soft.title">Qualités</h3>
+              <ul class="chips">
+                <li class="chip" data-i18n="skills.soft.i1">
+                  Esprit d’équipe (sports collectifs &amp; terrain)
+                </li>
+                <li class="chip" data-i18n="skills.soft.i2">
+                  Ponctualité, sérieux &amp; sens des responsabilités
+                </li>
+                <li class="chip" data-i18n="skills.soft.i3">
+                  Endurance physique &amp; sang-froid en rush
+                </li>
+                <li class="chip" data-i18n="skills.soft.i4">
+                  Communication fluide trilingue (FR / ES / EN)
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Vie étudiante -->
+      <section id="vie-etudiante" class="section" data-theme="vie-etudiante">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="sec-num screen-only">05</span>
+            <h2 class="sec-title" data-i18n="vie.title">
+              Vie étudiante &amp; centres d’intérêt
+            </h2>
+          </header>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3 class="box-title" data-i18n="vie.assoc.title">Engagements étudiants</h3>
+              <ul class="list">
+                <li class="item">
+                  <strong class="item-role" data-i18n="vie.assoc.a1.role">
+                    Membre engagé du BDS (Bureau des Sports) — IMT Atlantique
+                  </strong>
+                  <span class="item-desc" data-i18n="vie.assoc.a1.desc">
+                    Participation à l’organisation des activités sportives, tournois et événements étudiants du campus.
+                  </span>
+                </li>
+                <li class="item">
+                  <strong class="item-role" data-i18n="vie.assoc.a2.role">
+                    Vie associative &amp; campus — IMT Atlantique Nantes
+                  </strong>
+                  <span class="item-desc" data-i18n="vie.assoc.a2.desc">
+                    Implication dans la logistique, l’animation et la cohésion de promotion tout au long de l’année.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3 class="box-title" data-i18n="vie.hobbies.title">Sports &amp; passions</h3>
+              <ul class="list">
+                <li class="item">
+                  <strong class="item-role" data-i18n="vie.hobbies.h1.name">
+                    Handball &amp; Volley-ball
+                  </strong>
+                  <span class="item-desc" data-i18n="vie.hobbies.h1.desc">
+                    Sports collectifs pratiqués régulièrement : cohésion d’équipe, réactivité et persévérance.
+                  </span>
+                </li>
+                <li class="item">
+                  <strong class="item-role" data-i18n="vie.hobbies.h2.name">
+                    Intelligence Artificielle
+                  </strong>
+                  <span class="item-desc" data-i18n="vie.hobbies.h2.desc">
+                    Intérêt actif pour les applications concrètes de l’IA, l’automatisation et les outils numériques.
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. En ce moment -->
+      <section id="actuel" class="section" data-theme="actuel">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="sec-num screen-only">06</span>
+            <h2 class="sec-title" data-i18n="actuel.title">En ce moment</h2>
+            <p class="now-date">
+              <span data-i18n="actuel.label">Mis à jour :</span>
+              <time datetime="2026-12" data-i18n="actuel.date">Décembre 2026</time>
+            </p>
+          </header>
+
+          <ul class="now-list">
+            <li class="card now-item" data-i18n="actuel.i1">
+              Recherche active d’un stage ouvrier de 6 semaines (7 juin – 18 juillet 2027), ouvert à tout secteur industriel, logistique ou de production.
+            </li>
+            <li class="card now-item" data-i18n="actuel.i2">
+              Immersion en 1re année d’ingénieur à IMT Atlantique (Nantes) et implication au sein du BDS et de la vie étudiante.
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer no-print">
+      <span data-i18n="profil.name">Alberto IYASE</span>
+      <a href="#profil" class="top-link" data-i18n="ui.top">Haut de page</a>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

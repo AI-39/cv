@@ -1,0 +1,18 @@
+{
+  "name": "cv-stage-ouvrier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CV étudiant web minimaliste et génération PDF A4 ATS-friendly (FR/ES/EN) pour stage ouvrier",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pdf": "node scripts/generate-pdf.js",
+    "build:all": "vite build && node scripts/generate-pdf.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.51.0",
+    "vite": "^6.2.0"
+  }
+}
