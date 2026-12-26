@@ -81,7 +81,7 @@ export const TRANSLATIONS = {
       'Résultat : support de candidature clair, rapide et lisible aussi bien sur navigateur que sur papier.',
 
     'experiences.p4.title': 'Membre du Conseil Régional des Jeunes (CRJ)',
-    'experiences.p4.period': '2021 – 2023',
+    'experiences.p4.period': '2020 – 2022',
     'experiences.p4.context': 'Région Bretagne (Première – Terminale)',
     'experiences.p4.desc':
       'Participation aux sessions et groupes de travail collectifs pour porter des propositions concrètes au service des jeunes de la région.',
@@ -214,7 +214,7 @@ export const TRANSLATIONS = {
       'Resultado: presentación clara, rápida y legible tanto en navegador como en papel.',
 
     'experiences.p4.title': 'Miembro del Consejo Regional de Jóvenes (CRJ)',
-    'experiences.p4.period': '2021 – 2023',
+    'experiences.p4.period': '2020 – 2022',
     'experiences.p4.context': 'Región de Bretaña (1.º – 2.º de Bachillerato)',
     'experiences.p4.desc':
       'Participación en sesiones y grupos de trabajo colectivos para elaborar propuestas concretas dirigidas a la juventud de la región.',
@@ -347,7 +347,7 @@ export const TRANSLATIONS = {
       'Outcome: clear, fast application support readable both online and in print.',
 
     'experiences.p4.title': 'Member, Regional Youth Council (CRJ)',
-    'experiences.p4.period': '2021 – 2023',
+    'experiences.p4.period': '2020 – 2022',
     'experiences.p4.context': 'Brittany Region (High School Years 11–12)',
     'experiences.p4.desc':
       'Participated in plenary sessions and collaborative working groups to design concrete initiatives for regional youth.',
