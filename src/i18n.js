@@ -80,6 +80,14 @@ export const TRANSLATIONS = {
     'experiences.p3.result':
       'Résultat : support de candidature clair, rapide et lisible aussi bien sur navigateur que sur papier.',
 
+    'experiences.p4.title': 'Membre du Conseil Régional des Jeunes (CRJ)',
+    'experiences.p4.period': '2021 – 2023',
+    'experiences.p4.context': 'Région Bretagne (Première – Terminale)',
+    'experiences.p4.desc':
+      'Participation aux sessions et groupes de travail collectifs pour porter des propositions concrètes au service des jeunes de la région.',
+    'experiences.p4.result':
+      'Résultat : prise de parole en public, écoute active, travail en collectif et suivi de projets jusqu’à leur présentation.',
+
     'skills.title': 'Compétences',
     'skills.langs.title': 'Langues',
     'skills.langs.i1': 'Français — Niveau natif (C2)',
@@ -205,6 +213,14 @@ export const TRANSLATIONS = {
     'experiences.p3.result':
       'Resultado: presentación clara, rápida y legible tanto en navegador como en papel.',
 
+    'experiences.p4.title': 'Miembro del Consejo Regional de Jóvenes (CRJ)',
+    'experiences.p4.period': '2021 – 2023',
+    'experiences.p4.context': 'Región de Bretaña (1.º – 2.º de Bachillerato)',
+    'experiences.p4.desc':
+      'Participación en sesiones y grupos de trabajo colectivos para elaborar propuestas concretas dirigidas a la juventud de la región.',
+    'experiences.p4.result':
+      'Resultado: expresión en público, escucha activa, trabajo en equipo y seguimiento de proyectos hasta su presentación.',
+
     'skills.title': 'Competencias',
     'skills.langs.title': 'Idiomas',
     'skills.langs.i1': 'Español — Nivel nativo (C2)',
@@ -329,6 +345,14 @@ export const TRANSLATIONS = {
       'Built a lightweight HTML, CSS, and JavaScript web resume paired with a clean, synchronized single-page A4 PDF in three languages (FR, ES, EN).',
     'experiences.p3.result':
       'Outcome: clear, fast application support readable both online and in print.',
+
+    'experiences.p4.title': 'Member, Regional Youth Council (CRJ)',
+    'experiences.p4.period': '2021 – 2023',
+    'experiences.p4.context': 'Brittany Region (High School Years 11–12)',
+    'experiences.p4.desc':
+      'Participated in plenary sessions and collaborative working groups to design concrete initiatives for regional youth.',
+    'experiences.p4.result':
+      'Outcome: public speaking, active listening, teamwork, and seeing group proposals through to presentation.',
 
     'skills.title': 'Skills',
     'skills.langs.title': 'Languages',
