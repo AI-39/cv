@@ -42,6 +42,8 @@ export const TRANSLATIONS = {
     'formation.e1.school': 'IMT Atlantique — Campus de Nantes',
     'formation.e1.details':
       'Tronc commun d’ingénierie générale : sciences du numérique, télécommunications, informatique, IA et ouverture industrielle.',
+    'formation.e1.award':
+      'Lauréat de la Fondation Georges Besse (depuis 2026) — soutien d’excellence aux élèves-ingénieurs.',
 
     'formation.e2.degree': 'CPGE PCSI, PSI puis PSI* — Physique et Sciences de l’Ingénieur',
     'formation.e2.period': '2023 – 2026',
@@ -175,6 +177,8 @@ export const TRANSLATIONS = {
     'formation.e1.school': 'IMT Atlantique — Campus de Nantes',
     'formation.e1.details':
       'Tronco común de ingeniería general: ciencias digitales, telecomunicaciones, informática, IA y cultura industrial.',
+    'formation.e1.award':
+      'Laureado de la Fondation Georges Besse (desde 2026) — beca de excelencia para estudiantes de ingeniería.',
 
     'formation.e2.degree': 'Clases Preparatorias PCSI, PSI y PSI* — Física e Ingeniería',
     'formation.e2.period': '2023 – 2026',
@@ -308,6 +312,8 @@ export const TRANSLATIONS = {
     'formation.e1.school': 'IMT Atlantique — Nantes, France',
     'formation.e1.details':
       'Core engineering curriculum spanning digital systems, telecommunications, computer science, AI, and industrial fundamentals.',
+    'formation.e1.award':
+      'Fondation Georges Besse Laureate (since 2026) — merit fellowship for engineering students.',
 
     'formation.e2.degree': 'Preparatory Classes (PCSI, PSI & PSI*) — Physics & Engineering',
     'formation.e2.period': '2023 – 2026',

@@ -276,6 +276,14 @@
     color: #111111 !important;
   }
 
+  .award {
+    margin: 1.2pt 0 0 !important;
+    padding: 0 !important;
+    font-size: 8pt !important;
+    font-weight: 600 !important;
+    color: #1a5496 !important;
+  }
+
   /* ---- Skills (Compact Inline Rows) ---- */
   .skill-box {
     margin-bottom: 2.2pt !important;
